@@ -10,20 +10,28 @@ import (
 // 4 * (25min work, 5min break) = 2hr
 // 30min break
 
+type SessionType int
+
 
 const (
-	TIME_WORK = 25 * time.Minute
-	TIME_SHORT = 5 * time.Minute
-	TIME_LONG = 30 * time.Minute
+	TimeWork = 25 * time.Minute
+	TimeShort = 5 * time.Minute
+	TimeLong = 30 * time.Minute
+	SessionWork SessionType = iota
+	SessionShort
+	SessionLong
 )
 
 func prettify(d time.Duration) string {
 	return fmt.Sprintf("%d:%d", int(d.Minutes()), int(d.Seconds()) % 60)
 }
 
+func countdown(d time.Duration) {
+	ticker := time.NewTicker(time.second)
+
+}
+
 func main() {
-	fmt.Println(TIME_WORK.String())
-	fmt.Print(prettify(TIME_WORK))
-	fmt.Printf("%+v", TIME_WORK)
+	fmt.Print(prettify(TimeWork))
 
 }
