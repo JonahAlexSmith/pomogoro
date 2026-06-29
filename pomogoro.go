@@ -26,12 +26,10 @@ func prettify(d time.Duration) string {
 	return fmt.Sprintf("%d:%d", int(d.Minutes()), int(d.Seconds()) % 60)
 }
 
-func countdown(d time.Duration) {
-	ticker := time.NewTicker(time.second)
-
-}
+// func countdown(d time.Duration) {
+// 	ticker := time.NewTicker(time.second)
+// }
 
 func main() {
 	fmt.Print(prettify(TimeWork))
-
 }

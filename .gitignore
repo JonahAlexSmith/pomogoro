@@ -1,2 +1,5 @@
+# Direnv
+.direnv/
+
 # Binary
 pomogoro
